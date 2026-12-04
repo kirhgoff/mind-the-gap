@@ -1,0 +1,11 @@
+[tools]
+go = "1.27"
+
+[tasks.build]
+run = "CGO_ENABLED=0 go build -trimpath -o bin/mind-the-gap ./cmd/mind-the-gap"
+
+[tasks.test]
+run = "go test ./..."
+
+[tasks.bench]
+run = "go test -run '^$' -bench . ./internal/ingest ./internal/query"
