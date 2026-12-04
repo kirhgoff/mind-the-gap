@@ -15,6 +15,14 @@ Local, lossless memory index for coding-agent sessions across **Claude Code**, *
 
 ## Install
 
+### Install with an agent
+
+Point your coding agent at [`skills/install-mind-the-gap/SKILL.md`](skills/install-mind-the-gap/SKILL.md):
+
+> Follow `https://raw.githubusercontent.com/kirhgoff/mind-the-gap/main/skills/install-mind-the-gap/SKILL.md` to install and configure `mind-the-gap` on this machine.
+
+### Manual install
+
 ```sh
 go install github.com/kirhgoff/mind-the-gap/cmd/mind-the-gap@latest
 ```
