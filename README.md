@@ -21,6 +21,8 @@ Point your coding agent at [`skills/install-mind-the-gap/SKILL.md`](skills/insta
 
 > Follow `https://raw.githubusercontent.com/kirhgoff/mind-the-gap/main/skills/install-mind-the-gap/SKILL.md` to install and configure `mind-the-gap` on this machine.
 
+It installs the binary, wires the MCP server across detected harnesses, and installs the [`skills/mind-the-gap/SKILL.md`](skills/mind-the-gap/SKILL.md) usage skill (which uses MCP when available and falls back to the `--json` CLI in environments with an org MCP allowlist).
+
 ### Manual install
 
 ```sh

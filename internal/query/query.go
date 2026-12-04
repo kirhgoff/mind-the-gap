@@ -534,7 +534,7 @@ func (e *Engine) buildSessionFilters(ctx context.Context, proj string, harnesses
 func (e *Engine) resolveProjectFilter(ctx context.Context, raw string) (string, error) {
 	if raw == "current" {
 		dir := e.projectDir
-		if dir == "" {
+		if dir == "" || strings.Contains(dir, "${") {
 			dir, _ = os.Getwd()
 		}
 		if info := project.NewResolver(e.cfg.Projects).Resolve(dir, ""); info.ProjectKey != "" {
